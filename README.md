@@ -1,120 +1,44 @@
-<div align="center">
+<img src="./assets/profile-banner.svg" width="100%" alt="Rukha Manahil — AI engineering and full-stack development. Open to work." />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:0ea5e9&height=200&section=header&text=Rukha%20Manahil&fontSize=42&fontColor=0b1120&animation=twinkling&fontAlignY=35&desc=Final-year%20CS%20Student%20%7C%20AI%2FML%20Engineer&descAlignY=55&descSize=18&descColor=0b1120" width="100%"/>
+<p align="center">
+  <a href="https://careerlens360.vercel.app/"><strong>Try CareerLens</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/rukha-manahil-798572340/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:msrukha40@gmail.com">Email me</a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=Building+AI-powered+full-stack+apps;Next.js+%2B+TypeScript+%2B+Python;Currently+shipping+CareerLens+%F0%9F%9A%80;Open+to+AI%2FML+Internships" alt="Typing SVG" />
+I build AI applications in Python and TypeScript. My favorite part is figuring out where a model can get a real task wrong. On an electricity bill, for example, two payment amounts can both be correct. The one you need depends on when you pay.
 
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-7dd3fc?style=for-the-badge&logo=github&logoColor=0b1120)
+I'm a final-year Computer Science student at Government College University Faisalabad. I completed an AI/ML internship at NETSOL Technologies and I'm open to remote roles and opportunities in Lahore or Islamabad.
 
-![Profile Views](https://komarev.com/ghpvc/?username=Rukha-Manahil56&color=7dd3fc&style=for-the-badge&label=Profile+Views)
-![Followers](https://img.shields.io/github/followers/Rukha-Manahil56?label=Followers&style=for-the-badge&color=7dd3fc)
+## Selected work
 
-</div>
+### [CareerLens](https://careerlens360.vercel.app/) · Interview preparation
 
-<br/>
+Compare your resume with a job description, see which skills are missing, and practice interview questions tailored to the role. I built the web app with Next.js and Supabase, integrated Gemini and Groq, and deployed it on Vercel.
 
-## 🧠 Who I Am
+**[Live app](https://careerlens360.vercel.app/)** &nbsp; · &nbsp; [Source code](https://github.com/Rukha-Manahil56/Ai-resume-platform)
 
-```typescript
-const rukha = {
-  title: "Final-year CS Student | AI/ML Engineer",
-  stack: [
-    "JavaScript/TypeScript",
-    "Python",
-    "C++",
-    "Next.js",
-    "React",
-    "Tailwind CSS",
-    "Supabase",
-    "PostgreSQL",
-  ],
-  launchedProjects: ["CareerLens (AI Resume Platform)"],
-  certifications: [],
-  status: "Final-year BS Computer Science student",
-  openTo: ["AI/ML Internships", "Remote opportunities", "Lahore / Islamabad"],
-};
-```
+### [Utility Bill Decoder](https://github.com/Rukha-Manahil56/WTQ-Utility-Bill-Decoder) · Women Tech Quest 2026
 
-<br/>
+I used Gemini to read bill images and Python to check the extracted fields. The pipeline keeps missing values separate from zero charges, distinguishes amounts due before and after the deadline, and resumes interrupted runs.
 
-## 🚀 Featured Projects
+**[Explore the pipeline](https://github.com/Rukha-Manahil56/WTQ-Utility-Bill-Decoder)** &nbsp; · &nbsp; `Python` `Gemini API` `JSON`
 
-### CareerLens — AI Resume Platform
+### [Predictive Maintenance](https://github.com/Rukha-Manahil56/azureml-knn-maintenance) · Azure Machine Learning
 
-AI-powered resume analysis and mock interview platform with ATS scoring, client-side PDF parsing, and multi-model LLM fallback.
+Only **3.4% of 10,000 records** showed machine failures. A model could miss every failure and still look accurate, so I examined how many failures it caught. I compared three Azure ML workflows, deployed a KNN classifier, and tested its predictions through a REST API.
 
-<a href="https://github.com/Rukha-Manahil56/Ai-resume-platform">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rukha-Manahil56&repo=Ai-resume-platform&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc" />
-</a>
+**[See results and deployment notes](https://github.com/Rukha-Manahil56/azureml-knn-maintenance)** &nbsp; · &nbsp; `scikit-learn` `MLflow` `Azure ML`
 
-| Layer | Technology |
-|---|---|
-| Frontend | Next.js 15, TypeScript, Tailwind CSS |
-| Auth | Supabase Auth |
-| AI | Google Gemini API (gemini-2.0-flash-lite / gemini-2.0-flash), Groq (llama-3.3-70b-versatile fallback) |
-| Deployment | Vercel |
+## Currently building
 
-🔗 **Live:** [careerlens360.vercel.app](https://careerlens360.vercel.app/)
-💻 **Code:** [github.com/Rukha-Manahil56/Ai-resume-platform](https://github.com/Rukha-Manahil56/Ai-resume-platform)
+**FabriScan** is my team's final-year computer vision project. We're developing a camera-based system to flag defects as fabric moves through an inspection line. The project received positive feedback at NETSOL and is awaiting NIC review.
 
-<br/>
+## Tools I use
 
-## 🛠️ Tech Stack
-
-**Languages**
-
-![Languages](https://skillicons.dev/icons?i=js,ts,python,cpp)
-
-**Frontend**
-
-![Frontend](https://skillicons.dev/icons?i=nextjs,react,tailwind)
-
-**Backend / Infra**
-
-![Backend](https://skillicons.dev/icons?i=supabase)
-
-**Cloud**
-
-![Cloud](https://skillicons.dev/icons?i=vercel)
-
-**AI / DB**
-
-![DB](https://skillicons.dev/icons?i=postgres)
-![Gemini](https://img.shields.io/badge/Google_Gemini-7dd3fc?style=for-the-badge&logo=googlegemini&logoColor=0b1120)
-![Groq](https://img.shields.io/badge/Groq-7dd3fc?style=for-the-badge&logoColor=0b1120)
-
-**Dev Tools**
-
-![Dev Tools](https://skillicons.dev/icons?i=git,github,vscode)
-![Cursor](https://img.shields.io/badge/Cursor-7dd3fc?style=for-the-badge&logoColor=0b1120)
-![Windsurf](https://img.shields.io/badge/Windsurf-7dd3fc?style=for-the-badge&logoColor=0b1120)
-
-<br/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Rukha-Manahil56&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=c9d1d9" width="48%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rukha-Manahil56&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9" width="48%"/>
-
-<img src="https://streak-stats.demolab.com/?user=Rukha-Manahil56&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" width="70%"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Rukha-Manahil56&theme=nord&no-frame=true&no-bg=true&row=1&column=7" width="90%"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rukha-Manahil56&theme=react-dark&hide_border=true&color=7dd3fc&line=7dd3fc&point=ffffff" width="90%"/>
-
-</div>
-
-<br/>
-
-## 🔗 Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7dd3fc?style=for-the-badge&logo=linkedin&logoColor=0b1120)](https://www.linkedin.com/in/rukha-manahil-798572340/)
-[![Email](https://img.shields.io/badge/Email-7dd3fc?style=for-the-badge&logo=gmail&logoColor=0b1120)](mailto:msrukha40@gmail.com)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:0ea5e9&height=120&section=footer&animation=twinkling" width="100%"/>
+| Area | Tools |
+| --- | --- |
+| Machine learning | Python, PyTorch, scikit-learn, pandas, MLflow |
+| Web applications | TypeScript, Next.js, React, Tailwind CSS, Supabase, PostgreSQL |
+| APIs and automation | Gemini, Groq, REST APIs, n8n |
+| Deployment | Azure Machine Learning, Vercel, GitHub |
