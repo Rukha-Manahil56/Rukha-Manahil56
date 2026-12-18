@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="260" viewBox="0 0 1080 260" role="img" aria-labelledby="title">
+<title id="title">Rukha Manahil — AI engineering and full-stack development</title>
+<defs>
+<linearGradient id="sky"><stop stop-color="#241629"/><stop offset="1" stop-color="#50324f"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#c398e5" stop-opacity="0"/><stop offset=".42" stop-color="#c895ed"/><stop offset=".72" stop-color="#ffd4e4"/><stop offset="1" stop-color="#b999fa"/></linearGradient>
+</defs>
+<rect width="1080" height="260" rx="20" fill="url(#sky)"/>
+<g transform="translate(100 0) scale(.915 1)" fill="none" stroke="url(#wave)" stroke-width="1.45">
+<path opacity="0.35" d="M475 203 C660 240 690 -165 840 100 S1030 185 1120 20"/>
+<path opacity="0.37" d="M475 205 C660 234 690 -155 840 103 S1030 177 1120 24"/>
+<path opacity="0.38" d="M475 207 C660 228 690 -145 840 106 S1030 169 1120 28"/>
+<path opacity="0.40" d="M475 209 C660 222 690 -135 840 109 S1030 161 1120 32"/>
+<path opacity="0.41" d="M475 211 C660 216 690 -125 840 112 S1030 153 1120 36"/>
+<path opacity="0.43" d="M475 213 C660 210 690 -115 840 115 S1030 145 1120 40"/>
+<path opacity="0.45" d="M475 215 C660 204 690 -105 840 118 S1030 137 1120 44"/>
+<path opacity="0.46" d="M475 217 C660 198 690 -95 840 121 S1030 129 1120 48"/>
+<path opacity="0.48" d="M475 219 C660 192 690 -85 840 124 S1030 121 1120 52"/>
+<path opacity="0.49" d="M475 221 C660 186 690 -75 840 127 S1030 113 1120 56"/>
+<path opacity="0.51" d="M475 223 C660 180 690 -65 840 130 S1030 105 1120 60"/>
+<path opacity="0.53" d="M475 225 C660 174 690 -55 840 133 S1030 97 1120 64"/>
+<path opacity="0.54" d="M475 227 C660 168 690 -45 840 136 S1030 89 1120 68"/>
+<path opacity="0.56" d="M475 229 C660 162 690 -35 840 139 S1030 81 1120 72"/>
+<path opacity="0.57" d="M475 231 C660 156 690 -25 840 142 S1030 73 1120 76"/>
+<path opacity="0.59" d="M475 233 C660 150 690 -15 840 145 S1030 65 1120 80"/>
+<path opacity="0.61" d="M475 235 C660 144 690 -5 840 148 S1030 57 1120 84"/>
+<path opacity="0.62" d="M475 237 C660 138 690 5 840 151 S1030 49 1120 88"/>
+<path opacity="0.64" d="M475 239 C660 132 690 15 840 154 S1030 41 1120 92"/>
+<path opacity="0.65" d="M475 241 C660 126 690 25 840 157 S1030 33 1120 96"/>
+<path opacity="0.67" d="M475 243 C660 120 690 35 840 160 S1030 25 1120 100"/>
+<path opacity="0.69" d="M475 245 C660 114 690 45 840 163 S1030 17 1120 104"/>
+<path opacity="0.70" d="M475 247 C660 108 690 55 840 166 S1030 9 1120 108"/>
+<path opacity="0.72" d="M475 249 C660 102 690 65 840 169 S1030 1 1120 112"/>
+<path opacity="0.73" d="M475 251 C660 96 690 75 840 172 S1030 -7 1120 116"/>
+<path opacity="0.75" d="M475 253 C660 90 690 85 840 175 S1030 -15 1120 120"/>
+<path opacity="0.77" d="M475 255 C660 84 690 95 840 178 S1030 -23 1120 124"/>
+<path opacity="0.78" d="M475 257 C660 78 690 105 840 181 S1030 -31 1120 128"/>
+<path opacity="0.80" d="M475 259 C660 72 690 115 840 184 S1030 -39 1120 132"/>
+<path opacity="0.81" d="M475 261 C660 66 690 125 840 187 S1030 -47 1120 136"/>
+<path opacity="0.83" d="M475 263 C660 60 690 135 840 190 S1030 -55 1120 140"/>
+<path opacity="0.85" d="M475 265 C660 54 690 145 840 193 S1030 -63 1120 144"/>
+<path opacity="0.86" d="M475 267 C660 48 690 155 840 196 S1030 -71 1120 148"/>
+<path opacity="0.88" d="M475 269 C660 42 690 165 840 199 S1030 -79 1120 152"/>
+<path opacity="0.89" d="M475 271 C660 36 690 175 840 202 S1030 -87 1120 156"/>
+<path opacity="0.91" d="M475 273 C660 30 690 185 840 205 S1030 -95 1120 160"/>
+</g>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<circle cx="59" cy="56" r="6" fill="#ebaddb"/>
+<text x="78" y="62" font-size="18" letter-spacing="3" fill="#edc6e5">OPEN TO WORK</text>
+<text x="48" y="142" font-size="62" font-weight="bold" fill="#fff8fd">Rukha Manahil</text>
+<text x="52" y="201" font-size="23" fill="#edc6e5">AI engineering &amp; full-stack development</text>
+</g></svg>
